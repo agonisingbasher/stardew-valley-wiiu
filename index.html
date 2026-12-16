@@ -63,7 +63,7 @@
     section { padding: 20px 0 62px; }
     .section-label { color: var(--gold); font-size: .75rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
     h2 { margin: 7px 0 10px; font-size: clamp(1.8rem, 4vw, 2.7rem); line-height: 1.15; letter-spacing: -.035em; }
-    .section-lead { max-width: 760px; color: var(--muted); }
+    .section-lead { max-width: 760px; color: var(--muted);  overflow-wrap: anywhere; }
     .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 24px; }
     .card { padding: 22px; border: 1px solid var(--line); border-radius: 12px; background: linear-gradient(145deg, var(--panel-light), var(--panel)); }
     .card-number { color: var(--gold); font: 750 .8rem ui-monospace, monospace; letter-spacing: .12em; }
@@ -71,9 +71,9 @@
     .card p { margin: 0; color: var(--muted); font-size: .94rem; }
     .callout { margin-top: 22px; padding: 19px 22px; border-left: 3px solid var(--gold); border-radius: 0 9px 9px 0; background: #24261d; color: var(--muted); }
     .callout strong { color: var(--text); }
-    .status-table, .perf-table { width: 100%; margin-top: 20px; border-collapse: collapse; }
+    .status-table, .perf-table { width: 100%; max-width: 100%; margin-top: 20px; border-collapse: collapse; table-layout: fixed; }
     .status-table th, .status-table td,
-    .perf-table th, .perf-table td { padding: 13px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .perf-table th, .perf-table td { padding: 13px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
     .status-table th, .perf-table th { color: var(--green); font-size: .85rem; }
     .status-table td, .perf-table td { color: var(--muted); }
     .status-table td:first-child { width: 25%; color: var(--text); font-weight: 700; }
@@ -113,7 +113,7 @@
   </style>
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
 <script defer src="public-views.js"></script>
-</head>
+<meta property="og:type" content="website"><meta property="og:title" content="Stardew Valley para Wii U — V0.14 R9"><meta property="og:description" content="Laboratório nativo para Wii U e Cemu: fazenda na TV, GamePad independente, 48 mapas, 34 NPCs, cache por região e medições reais de desempenho. Em desenvolvimento."><meta property="og:url" content="https://agonisingbasher.github.io/stardew-valley-wiiu/"><meta property="og:image" content="https://agonisingbasher.github.io/stardew-valley-wiiu/docs/cemu-r2-release.png"><meta name="twitter:card" content="summary_large_image"></head>
 <body>
   <header class="wrap topbar">
     <a class="brand" href="#inicio">🌱 Stardew Valley · Wii U</a>
@@ -130,7 +130,8 @@
         <button class="language-toggle" type="button" data-lang-option="fr" lang="fr" aria-label="Français">FR</button>
       </span>
     </nav>
-  </header>
+  </header><section class="portfolio-summary" aria-label="Resumo do projeto" style="max-width:1120px;margin:18px auto;padding:16px 20px;border:1px solid rgba(128,128,128,.45);border-radius:14px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;box-sizing:border-box;width:calc(100% - 32px)"><p data-ps-summary style="margin:0;flex:1 1 280px;min-width:0;line-height:1.55">Laboratório nativo para Wii U e Cemu: fazenda na TV, GamePad independente, 48 mapas, 34 NPCs, cache por região e medições reais de desempenho. Em desenvolvimento.</p><span style="display:flex;flex-wrap:wrap;gap:10px"><a data-ps-cta href="#projeto" style="font-weight:800">Ver estado do projeto</a><a data-ps-back href="https://agonisingbasher.github.io/personal-website/?lang=pt-BR">← Voltar ao portfólio</a></span></section>
+<script>(function(){var d={"summary": {"pt-BR": "Laboratório nativo para Wii U e Cemu: fazenda na TV, GamePad independente, 48 mapas, 34 NPCs, cache por região e medições reais de desempenho. Em desenvolvimento.", "en": "Native lab for Wii U and Cemu: farm on the TV, independent GamePad, 48 maps, 34 NPCs, per-region cache and real performance measurements. In development.", "es": "Laboratorio nativo para Wii U y Cemu: granja en la TV, GamePad independiente, 48 mapas, 34 NPC, caché por región y mediciones reales de rendimiento. En desarrollo.", "fr": "Laboratoire natif pour Wii U et Cemu : ferme sur la TV, GamePad indépendant, 48 cartes, 34 PNJ, cache par région et mesures réelles de performance. En développement."}, "cta": {"pt-BR": "Ver estado do projeto", "en": "See project status", "es": "Ver estado del proyecto", "fr": "Voir l’état du projet"}, "back": {"pt-BR": "← Voltar ao portfólio", "en": "← Back to portfolio", "es": "← Volver al portafolio", "fr": "← Retour au portfolio"}};function lang(){var l=(document.documentElement.lang||'pt-BR');return d.summary[l]?l:'pt-BR';}function apply(){var l=lang();var q=function(s){return document.querySelector(s);};var a=q('[data-ps-summary]'),b=q('[data-ps-cta]'),c=q('[data-ps-back]');if(a)a.textContent=d.summary[l];if(b)b.textContent=d.cta[l];if(c){c.textContent=d.back[l];c.href='https://agonisingbasher.github.io/personal-website/?lang='+l;}}apply();new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});})();</script>
 
   <main id="inicio">
     <div class="wrap">
